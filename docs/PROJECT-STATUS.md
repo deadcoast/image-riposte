@@ -26,7 +26,7 @@ separate, stated scopes.
 
 Reviewed 2026-09-20. **Version 0.5.0; development audit open; release milestone pending.**
 The working list, correction and resumption checkpoint are in
-[todo-audit.PACER.md](../todo-audit.PACER.md). Guarded PACER updates resumed on
+[todo-audit.PACER.md](todo-audit.PACER.md). Guarded PACER updates resumed on
 2026-09-20 under NDL-021: PAC-044 reconciles deferred implementation records,
 PAC-036 reviews exact acceptance evidence, and PAC-035 implements cancellable browser
 scans. PAC-029 through PAC-033 have bounded implementation evidence. PAC-028 was

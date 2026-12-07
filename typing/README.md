@@ -2,7 +2,7 @@
 
 Current project/milestone status is in [PROJECT-STATUS.md](../docs/PROJECT-STATUS.md).
 Guarded register updates resumed under the named checkpoint
-[todo-audit.PACER.md](../todo-audit.PACER.md). This guide's current counts come from
+[todo-audit.PACER.md](../docs/todo-audit.PACER.md). This guide's current counts come from
 `evidence/verification.json`; earlier task records below remain historical.
 PAC-042 reviews 81 application hashes, 564 signatures and 66 importable leaf
 modules. All seven external stages pass. The strict source audit remains FAIL:

@@ -4,7 +4,7 @@
 The complete PACER task calls for a declared module/error-class reduction, starting
 with shared request/result records and mutation boundaries. It does not require
 or establish a clean source-wide audit. The working checkpoint is
-[todo-audit.PACER.md](../../todo-audit.PACER.md); all four registers remain frozen.
+[todo-audit.PACER.md](../../docs/todo-audit.PACER.md); all four registers remain frozen.
 
 ## Implemented scope
 

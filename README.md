@@ -10,7 +10,7 @@ Use the [documentation map](docs/README.md) and [current workflow/data contract]
 
 Current development status, version/configuration identity and validation limits
 are in [PROJECT-STATUS.md](docs/PROJECT-STATUS.md). The
-[development audit and checkpoints](todo-audit.PACER.md) records the implementation
+[development audit and checkpoints](docs/todo-audit.PACER.md) records the implementation
 history. Guarded PACER updates resumed on 2026-09-20: PAC-044 reconciles that history,
 PAC-036 reviews acceptance, PAC-035 adds cancellable browser scans, and PAC-037
 adds guided browser category editing. PAC-038 shares recovery guidance across the
@@ -49,7 +49,6 @@ file checks and rejection of catalog changes during apply. See the
 [catalog-scaling evidence](evidence/catalog-scaling/README.md) for measured scope.
 
 RIPOSTE lets you protect selected images, sort a folder, or explicitly do both. Sorting separates images and videos, rebuilds images with date-only metadata, and retains original files privately for undo. Protection uses selected local models; exact reviewed outputs can be packaged for sharing. Direct commands and the interactive terminal share the same operations. The browser remains available; the workshop remains optional.
-
 
 Named publishing settings are shared by CLI, terminal and browser. Use `riposte recipes ROOT` or the publishing form's **Recipes** controls. See [reusable publishing recipes](docs/PUBLISHING.md#reusable-publishing-recipes). Loading and saving settings never starts processing.
 

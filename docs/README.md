@@ -15,7 +15,7 @@ behavior; a historical heading or passing old report is not current acceptance.
 | Duplicate labels, confidence and report exports | [Duplicate Finder](DUPLICATES.md) |
 | Install, launch, tests and build | [Rebuild](REBUILD.md) |
 | Implemented work and qualification limits | [Project status](PROJECT-STATUS.md), [changelog](CHANGELOG.md) |
-| Outstanding development and exact checkpoints | [todo-audit.PACER.md](../todo-audit.PACER.md) and the guarded PACER registers |
+| Outstanding development and exact checkpoints | [todo-audit.PACER.md](todo-audit.PACER.md) and the guarded PACER registers |
 | Research claims and their evidence | [PCUC](PCUC.md), [sorting research review](research/sorting/RIPOSTE-REVIEW.md) |
 
 Research files describe proposals and findings. Their presence does not imply

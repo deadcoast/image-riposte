@@ -2,7 +2,7 @@
 
 User authority: "Next: PAC-038 — consistent error and recovery guidance."
 NDL-024 admits this implementation; OGM-025 defines the bounded requirement.
-The active development record is [todo-audit.PACER.md](../../todo-audit.PACER.md).
+The active development record is [todo-audit.PACER.md](../../docs/todo-audit.PACER.md).
 
 ## Implemented
 

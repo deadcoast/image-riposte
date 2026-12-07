@@ -24,7 +24,7 @@ sort state-polling failure are retained alongside passing reruns. The polling
 failure's cause is unconfirmed. No independent human, pretrained-model efficacy,
 clean-install or different-platform qualification is inferred.
 
-The exact evidence index is [evidence/publishing-recipes/README.md](evidence/publishing-recipes/README.md).
+The exact evidence index is [evidence/publishing-recipes/README.md](../evidence/publishing-recipes/README.md).
 It names test logs, reviewed source contracts, native screenshots, static UI
 findings, parser/archive checks and package verification. Guarded reconciliation,
 source-bound acceptance and task/nodule outcomes are in that folder's
@@ -56,7 +56,7 @@ skip; all seven external declaration checks passed (536 signatures, 63 leaf
 modules). Shipping parser, complete 43-command inventory, local links and archive
 checks pass. All 76 application files match the preceding reviewed snapshot.
 Fresh package parity, exact counts, command logs and source-bound acceptance are
-retained in [evidence/documentation-contracts/README.md](evidence/documentation-contracts/README.md).
+retained in [evidence/documentation-contracts/README.md](../evidence/documentation-contracts/README.md).
 The previous 825-diagnostic strict source audit remains a failure; it was not
 rerun or reclassified by this documentation-only stage. No new UI/human, model,
 clean-install or cross-platform qualification is claimed.
@@ -450,7 +450,7 @@ identify **0.5.0**. No new product version or completed release is declared here
 The prior root manifest identified 0.4.0 and was stale; its original bytes are
 preserved under `history/v0.4.0/RELEASE-MANIFEST.json`. The root manifest now
 describes the explicit current development scope and marks this audit open.
-See [project status](docs/PROJECT-STATUS.md) for current contracts and release gates.
+See [project status](PROJECT-STATUS.md) for current contracts and release gates.
 
 - At this historical review, install/start/menu regressions: **29 passed** on Windows Python 3.14.3.
   Install and launch subprocesses use adapters; this is not clean bootstrap
@@ -464,7 +464,7 @@ See [project status](docs/PROJECT-STATUS.md) for current contracts and release g
 - The raw-source audit matched that pre-repair source: **1,103 diagnostics
   in 37 of 49 Python files**. External contracts do not clear these findings.
 - Read-only PACER onboarding/validation passed; TODO has 31 DONE and 16 TODO rows.
-  Frozen register hashes are in the [review evidence](evidence/milestone-reconciliation-2026-09-18/review.json).
+  Frozen register hashes are in the [review evidence](../evidence/milestone-reconciliation-2026-09-18/review.json).
 - An offline locked install dry-run resolved successfully and proposed refreshing
   only the editable application package. It did not install anything.
 - Real Windows wrapper/version, START linear-menu open/exit and sort/rules help
@@ -531,7 +531,7 @@ Linux/macOS qualification. Fresh contracts pass **393 signatures / 47 leaf modul
 57 source files**. Raw-source mypy remains failing at **1,102 diagnostics / 37 files
 (50 checked)**. Fresh source/sdist/wheel/isolated-target equality and installed
 crash/CLI undo/legacy upgrade pass. Earlier Windows rename, browser sandbox and
-typing failures remain preserved. See [acceptance and limits](evidence/workspace-lease/README.md).
+typing failures remain preserved. See [acceptance and limits](../evidence/workspace-lease/README.md).
 
 **Next action:** PAC-030 shared application-root separation. Reproduce the CLI/API/
 terminal and installed-layout cases before repair; then PAC-031 preview binding.
@@ -577,7 +577,7 @@ contract run correctly rejected its checkout-local fixtures; moving only those
 fixtures to system temporary storage retains the real production guard. Fresh
 source/sdist/wheel/isolated-target equality and source/installed CLI/API/terminal
 checks pass. The existing Windows wrapper/version and actual START linear menu
-open/q-exit pass. See [evidence and exact limits](evidence/application-roots/README.md).
+open/q-exit pass. See [evidence and exact limits](../evidence/application-roots/README.md).
 
 **Next action: PAC-031 — bind ordinary and combined sorting to the reviewed
 preview.** Reproduce added/changed/removed inputs and policy drift before editing.
@@ -615,7 +615,7 @@ codec imports and a complete callback annotation resolved those five. Fresh
 source/sdist/wheel/isolated-target equality and real CLI/API/service preview,
 apply, exact undo and combined model gates pass. Actual Windows wrapper/version
 and START linear menu open/q-exit pass. No real-model efficacy or clean bootstrap
-qualification is added. See [evidence and limits](evidence/sort-preview/README.md).
+qualification is added. See [evidence and limits](../evidence/sort-preview/README.md).
 
 The first compatibility failure output and sandbox browser timeouts remain
 preserved. Existing fixture callers now obtain explicit previews. A late
@@ -663,7 +663,7 @@ Fresh source/sdist/wheel/isolated-install equality covers **59 application files
 Real indexed lookup, owned/external database changes, audit, CLI/API/service
 preview/apply/exact undo and combined model gates pass. Actual Windows wrapper
 and START linear menu/q-exit pass. Failed pre-fix, first adapter and no-op package
-fixture checks remain preserved. See [evidence and limits](evidence/catalog-scaling/README.md).
+fixture checks remain preserved. See [evidence and limits](../evidence/catalog-scaling/README.md).
 The revision guard detects SQLite database changes and path replacement; it is
 not a cryptographic monitor of arbitrary raw database-file tampering.
 
@@ -696,7 +696,7 @@ files changed, including the new `records.py`. Runtime values, producer checks,
 preview binding, mutation ordering and exact undo remain covered by regressions.
 Localized casts retain existing validated-record and controller-state assumptions;
 they do not add runtime validation. The reviewed statement changes and casts are
-listed in [source-typing evidence](evidence/source-typing/README.md).
+listed in [source-typing evidence](../evidence/source-typing/README.md).
 
 The unchanged strict audit falls from **1,100 to 876 diagnostics**: **224 fewer**,
 in **36 files out of 53 checked**. No module/error-class count increases. Missing
@@ -733,8 +733,8 @@ is shelved. The four-register freeze remains; PCUC-001 is a Markdown study label
 INFERRED phase chain: primary research -> chain-rule formulation -> counterexamples
 and numerical/resource limits -> shared-view kernel -> production integration ->
 independent proof/benchmark/regression/package checks. This chain is now implemented
-for shared publication views; [PCUC standard](docs/PCUC.md) and
-[study](evidence/pcuc-shared-views/README.md) preserve its sources and reasoning.
+for shared publication views; [PCUC standard](PCUC.md) and
+[study](../evidence/pcuc-shared-views/README.md) preserve its sources and reasoning.
 
 OBSERVED: PACER's PAC-016/OVR-026 context and actual `release_guard.py` already
 implement best-feasible selection. The initial final-iterate concern belongs to
@@ -802,7 +802,7 @@ contrast, filtered and clean-failed groups remain counted, and no review is prom
 to a protection certificate. The exact paired control-minus-candidate arithmetic
 is exhaustive over all 32 binary arm outcomes and bounded by [-1,1]. The proof,
 research sources, counterexamples and use cases are in
-[PCUC-002 evidence](evidence/pcuc-experiments/README.md).
+[PCUC-002 evidence](../evidence/pcuc-experiments/README.md).
 
 Native full suite: **1,228 passed, 9 platform skips, 2 dependency warnings**. The
 first full pass preceded a source-annotation/default correction detected by
@@ -861,7 +861,7 @@ observed sum S, exact completion bounds are [(S-U)/N,(S+U)/N], width 2U/N.
 No point mean is supplied while U>0. `prove.py` verifies 216 sample states and 343
 extreme completions against the production function. These are boundedness-only
 finite-sample sensitivity bounds, not confidence intervals or efficacy inference.
-[PCUC-003 research and critique](evidence/pcuc-cohorts/README.md) preserves sources,
+[PCUC-003 research and critique](../evidence/pcuc-cohorts/README.md) preserves sources,
 assumptions, complexity, alternatives and use cases.
 
 Final native suite: **1,250 passed, 9 platform skips, 2 dependency warnings**.
@@ -921,7 +921,7 @@ completion ranges, not confidence intervals. Pairwise Cohen kappa retains the
 2x2 counts, is withheld for missing decisions, and is undefined when Pe=1.
 No averaged kappa or automatic reliability/efficacy threshold is introduced.
 Research, assumptions, critique and executable use cases are retained in
-[PCUC-004 evidence](evidence/pcuc-review-panels/README.md).
+[PCUC-004 evidence](../evidence/pcuc-review-panels/README.md).
 
 Final native suite: **1,286 passed, 9 platform skips, 2 dependency warnings**.
 The final source remained unchanged throughout that run. First focused checks:
@@ -986,7 +986,7 @@ and disabled automatic resizing preserve that geometry through the library's
 square-root/rounding path. Executed checks cover 4,115 aspect cases, all 17 lattice
 and area cases, and equality with the installed library bucket table. This proves
 the stated finite geometry properties, not image quality or efficacy. Research,
-critique and use cases are retained in [PCUC-005 evidence](evidence/pcuc-kontext/README.md).
+critique and use cases are retained in [PCUC-005 evidence](../evidence/pcuc-kontext/README.md).
 
 A real locally constructed Diffusers/Transformers pipeline with tiny random
 weights executed three two-step CPU runs under test-only device overrides. The
@@ -1261,7 +1261,7 @@ Final previews page three rasters at a time without truncating batch selection.
 Batch start skips preview rendering. Paging checks passed 124 tests; the last
 explicit-keyword service repair passed 192 focused checks.
 
-Executed evidence: [evidence/spatial-budgets/README.md](evidence/spatial-budgets/README.md).
+Executed evidence: [evidence/spatial-budgets/README.md](../evidence/spatial-budgets/README.md).
 Focused: 187 passed/1 symlink privilege skip. Full non-browser: 1673 passed/12
 platform or privilege skips. Actual Chromium: seven passed. External contracts:
 all seven stages pass, 83 application files, 70 declaration pairs, 582 signatures,
@@ -1280,7 +1280,7 @@ Governance issue to resolve: I mistakenly included the bare directory
 accepts that declaration while active but requires every new asset to be a registered
 file at absorption, and rejects deleting an admitted value. All actual files are now
 registered and retained. The exact proposed metadata correction is
-[evidence/spatial-budgets/nodule-path-correction.json](evidence/spatial-budgets/nodule-path-correction.json).
+[evidence/spatial-budgets/nodule-path-correction.json](../evidence/spatial-budgets/nodule-path-correction.json).
 Do not invent a FILE row for a directory, relocate evidence to satisfy the guard,
 or remove functional requirements. Nodule absorption remains outstanding until the
 path-declaration correction can be performed through an authorized repair route.
@@ -1293,12 +1293,12 @@ USER: "Approve the one-entry correction and close PAC-043".
 The reviewed transactional repair removed only the erroneous bare directory from
 NDL-029 NewAssets, preserving all ten registered files and every requirement.
 The exact applied revision and validation are in
-[evidence/spatial-budgets/nodule-path-applied.json](evidence/spatial-budgets/nodule-path-applied.json).
+[evidence/spatial-budgets/nodule-path-applied.json](../evidence/spatial-budgets/nodule-path-applied.json).
 An initial attempt refused to publish an unintended archive-header expansion;
 that failure remains recorded and the helper now preserves existing columns.
 The correction resolves the governance issue recorded above. Fresh documentation,
 source-hash and rebuilt-package checks carry forward the executed regression
 results without claiming another runtime test run. Final guarded task/nodule
 states and acceptance freshness are recorded in
-[evidence/spatial-budgets/governance.json](evidence/spatial-budgets/governance.json).
+[evidence/spatial-budgets/governance.json](../evidence/spatial-budgets/governance.json).
 PAC-015 real-model/platform qualification remains pending; PAC-034 stays shelved.

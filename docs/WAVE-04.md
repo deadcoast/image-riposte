@@ -5,7 +5,7 @@ inventory. Its seven-action/27-command scope is superseded by the
 [current CLI inventory](CLI.md#command-inventory) and
 [independent workflows](CURRENT-CONTRACT.md#independent-workflows-and-consent).
 Use [project status](PROJECT-STATUS.md) for later qualifications and
-[todo-audit.PACER.md](../todo-audit.PACER.md) for current development checkpoints.
+[todo-audit.PACER.md](todo-audit.PACER.md) for current development checkpoints.
 The completed-development body below remains byte-identical to its prior record.
 
 ## Completed development

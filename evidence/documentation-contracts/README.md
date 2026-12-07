@@ -3,7 +3,7 @@
 Authority: "CONTINUE development utilizing the NEXT PAC", following PAC-038's
 named PAC-039 handoff. NDL-025 admits this documentation stage; OGM-026 records
 its bounded requirement. The exact working checkpoint is
-[todo-audit.PACER.md](../../todo-audit.PACER.md).
+[todo-audit.PACER.md](../../docs/todo-audit.PACER.md).
 
 ## Changes and source review
 
